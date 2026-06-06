@@ -1,0 +1,15 @@
+# Compiled objects and libraries
+*.o
+*.so
+*.dylib
+*.dll
+*.a
+*.lib
+
+# Executables
+local_testbench
+*.exe
+
+# macOS
+.DS_Store
+*.dSYM/
